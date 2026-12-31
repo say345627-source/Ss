@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <!-- مطلوب فقط لمنع إلغاء تثبيت التطبيق بسهولة من النظام -->
+    </uses-policies>
+</device-admin>

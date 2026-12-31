@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">حارس الشاشة</string>
+    <string name="accessibility_service_description">يراقب الكلمات المحظورة على الشاشة ويحمي الإعدادات من التعطيل أوفلاين بالكامل.</string>
+    <string name="device_admin_description">يمنع إلغاء تثبيت التطبيق أثناء تفعيل وضع الحماية.</string>
+</resources>
